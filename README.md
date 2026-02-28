@@ -76,7 +76,7 @@ The original codebase contained **19 bugs** across 5 files. Here is a complete r
 
 ### Prerequisites
 - Python 3.10+
-- Google API key (Gemini) from [Google AI Studio](https://aistudio.google.com/)
+- Groq API Key (Groq) from [Groq Cloud Console](https://console.groq.com/keys)
 - *(Optional for async mode)* Docker for Redis
 
 ### 1. Clone & Install
